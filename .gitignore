@@ -1,0 +1,8 @@
+config/config.local.php
+error_log
+admin/error_log
+*.log
+*.zip
+orders.json
+uploads/*
+!uploads/.gitkeep
